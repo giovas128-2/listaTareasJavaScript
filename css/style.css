@@ -1,0 +1,170 @@
+body {
+    background-color: antiquewhite;
+}
+#title{
+    color:rgb(189, 146, 93);
+    font-size: 50px;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+#line{
+    width: 90%;
+    height: 2px;
+    background-color: rgb(139, 90, 22);
+}
+#btnAddTasks{
+    color: rgb(64, 46, 0);
+    border-color: rgb(165, 122, 42);
+    font-family: "Times New Roman", Times, serif;
+    font-size: 30px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    background-color: rgb(250, 223, 188);
+    position: relative;
+    width: 1000px;
+    height: 200px;
+    border-radius: 20px 20px 20px 20px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-style:dashed;
+
+}
+#btnAddTasks:before{
+    content: "";
+  position: absolute;
+  height: 100%;
+  width: 0;
+  background : #fff;
+  left: 0;
+  bottom: 0;
+  transition: all .3s;
+  opacity: 0.3;
+}
+#btnAddTasks:hover:before{
+    width: 100%;
+}
+
+.btn-5 {
+  text-align: center;
+  display: inline-block;
+  padding: 15px 40px;
+  border: 1px solid #fff;
+  cursor: pointer;
+  letter-spacing: 2px;
+  position:relative;
+  overflow:hidden;
+  margin: 0 20px;
+}
+
+.btn-5:before {
+  content: "";
+  position: absolute;
+  height: 100%;
+  width: 0;
+  background : #fff;
+  left: 0;
+  bottom: 0;
+  transition: all .3s;
+  opacity: 0.3;
+}
+
+.btn-5:hover:before {
+  width: 100%;
+}
+#center{
+    display: flex;
+    justify-content: center;
+}
+#cardTasks{
+    border-radius: 20px 20px 20px 20px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+    border: solid;
+    border-color: rgb(165, 122, 42);
+    width: 1000px;
+    height: 300px;
+    background-color: #fcd29b;
+    flex-direction: column;
+}
+#titleCardTasks{
+    margin-top: 20px;
+    margin-left: 50px;
+    color:rgb(112, 74, 0);
+}
+#lineCard{
+    border-style:initial;
+    width: 90%;
+    height: 2px;
+    background-color: rgb(139, 90, 22);
+}
+#primero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#btnEliminarCardTasks{
+    margin-top: 10px;
+    margin-right: 55px;
+    font-size: 15px;
+    font-family: "Times New Roman", Times, serif;
+    width: 130px;
+    height: 50px;
+    color:#4a2d00;
+    border-color:rgb(212, 157, 85);
+    background-color:rgb(212, 157, 85);
+    border-radius: 7px;
+    box-shadow: 0 7px 0px #977139;
+    display: inline-block;
+    transition: all .2s;
+    top: 0;
+            cursor: pointer;
+}
+#btnEliminarCardTasks:active{
+    top: 3px;
+    box-shadow: 0 2px 0px #977139;
+    transition: all .2s;
+}
+.btn-9 {
+  background: #51A3B8;
+            font-size: 20px;
+            color: white;
+            border-radius: 7px;
+            box-shadow: 0 7px 0px #387796;
+            display: inline-block;
+            transition: all .2s;
+            position: relative;
+            padding: 20px 25px;
+            position: relative;
+            top: 0;
+            cursor: pointer;
+  margin:0 20px;
+}
+
+ .btn-9:active {
+            top: 3px;
+            box-shadow: 0 2px 0px #387796;
+            transition: all .2s;
+        }
+#contenido{
+    height: 190px;
+    flex: 1;      /* Altura fija */
+    overflow-y: auto;    /* Barra vertical si el texto es muy largo */
+    overflow-x: hidden;  /* Evita barra horizontal */
+    padding: 0px 50px;
+    box-sizing: border-box;
+}
+#contenido::-webkit-scrollbar-thumb{
+    background: rgb(165, 122, 42);
+}
+#contenido::-webkit-scrollbar-track{
+    background: #f5d8ab;
+}
+#textCardTasks{
+    font-size: 20px;
+    margin: 0;
+    color: rgb(56, 32, 0);
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    font-family: "Times New Roman", Times, serif;
+}
